@@ -277,8 +277,8 @@ a { text-decoration: none; color: inherit; }
 /* ===== Banner de presente ===== */
 .gift-banner {
   max-width: var(--max-width);
-  margin: 80px auto;
-  padding: 0 24px;
+  margin: 25px ;
+  padding: 10 24px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   background: var(--green-dark);
