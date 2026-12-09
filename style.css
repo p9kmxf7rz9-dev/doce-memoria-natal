@@ -210,6 +210,11 @@ a { text-decoration: none; color: inherit; }
   overflow: hidden;
   border: 1px solid #ecdfc6;
 }
+
+.product-card p {
+color: oklch(59.987% 0.00007 271.152);
+}
+
 .product-image {
   height: 180px;
   position: relative;
@@ -248,6 +253,11 @@ a { text-decoration: none; color: inherit; }
   margin-bottom: 14px;
   font-weight: 700;
 }
+
+.price p {
+  color: var(gray);
+}
+
 .price .current {
   color: var(--red);
   font-size: 16px;
